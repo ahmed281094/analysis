@@ -9,4 +9,4 @@ router.post("/websites/analysis", createAnalysis);
 
 router.get("/websites/:id/analyses", getAnalysesByWebsite);
 
-export default router;
+export default router
